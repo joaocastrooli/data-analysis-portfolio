@@ -1,0 +1,51 @@
+﻿IDCliente;MarcaModelo;Modelo;Tamanho;Sexo;DataHoraVenda;Valor
+1;Nike Ultra;------;42;Femenino;21/04/2025 16:58;338,08
+2;Nike Flex;------;34;Feminino;24/04/2025 12:51;236,52
+3;  Puma  Runner;------;41;Masculino;21/04/2025 23:17;339,23
+4;Mizuno Flex;------;42;Feminino;19/04/2025 20:35;556,49
+5;Puma Zoom;------;41;Masculino;03/05/2025 10:37;796,94
+6;Mizuno Ultra;------;41;Masculino;08/04/2025 15:49;539,62
+7;Puma Flex;------;37;Feminino;14/04/2025 06:04;391,72
+8; Puma  Runner;------;35;Feminino;15/04/2025 03:43;461,97
+9;Nike Flex;------;42;Feminino;30/04/2025 21:05;455,49
+10; Puma  Street;------;38;Feminino;12/04/2025 22:23;298,48
+11;Mizuno Street;------;38;Masculino;22/04/2025 20:58;243,11
+12;Nike Ultra;------;38;Feminino;17/04/2025 22:02;428,38
+13; Puma  Street;------;36;Masculino;10/04/2025 05:16;595,77
+14;Adidas Ultra;------;37;Feminino;13/04/2025 19:30;626,45
+15;Nike Flex;------;40;Feminino;29/04/2025 00:06;244,42
+16;Nike Ultra;------;42;Feminino;10/04/2025 06:49;239,25
+17;Nike Flex;------;39;Feminino;22/04/2025 17:34;189,76
+18;Mizuno Ultra;------;35;Feminino;13/04/2025 01:39;621,33
+19;Adidas Flex;------;39;Feminino;10/04/2025 14:23;512,05
+20;Adidas Ultra;------;41;Feminino;14/04/2025 06:02;384,47
+21;Puma Ultra;------;38;Feminino;23/04/2025 22:16;453,58
+22;Reebok Street;------;40;Feminino;21/04/2025 10:20;527,91
+23;Mizuno Flex;------;38;Masculino;07/04/2025 02:37;723,93
+24;Adidas Zoom;------;40;Masculino;27/04/2025 16:23;443,18
+25;Nike Zoom;------;34;Masculino;08/04/2025 12:05;198,45
+26;Mizuno Ultra;------;41;Masculino;13/04/2025 23:56;757,34
+27;Mizuno Runner;------;38;Masculino;09/04/2025 01:10;445
+28;Puma Zoom;------;40;Masculino;30/04/2025 23:05;729,26
+29;Nike Runner;------;39;Feminino;06/04/2025 05:38;628,59
+30;Adidas Runner;------;34;Masculino;10/04/2025 14:35;308,03
+31;Nike Flex;------;38;Feminino;30/04/2025 02:38;408,41
+32;Mizuno Ultra;------;42;Feminino;17/04/2025 19:11;359,77
+33;Puma Flex;------;42;Feminino;11/04/2025 01:09;305,8
+34;Adidas Flex;------;40;Masculino;22/04/2025 15:52;549,08
+35;Mizuno Flex;------;36;Masculino;03/04/2025 15:03;457,33
+36;Reebok Zoom;------;39;Masculino;25/04/2025 07:57;795,27
+37;Adidas Ultra;------;40;Feminino;05/04/2025 10:52;245,07
+38;Mizuno Street;------;39;Feminino;01/05/2025 20:01;721,9
+39; Puma  Runner;------;37;Masculino;08/04/2025 20:56;491,46
+40;Nike Ultra;------;43;Feminino;27/04/2025 07:26;158,61
+41;Reebok Ultra;------;37;Feminino;15/04/2025 20:56;638,25
+42;Adidas Runner;------;35;Masculino;18/04/2025 06:26;716,22
+43;Mizuno Street;------;38;Feminino;12/04/2025 00:47;392,41
+44; Puma  Runner;------;38;Feminino;06/04/2025 20:31;251,04
+45;Nike Street;------;43;Masculino;14/04/2025 06:37;432,33
+46;Mizuno Flex;------;37;Masculino;19/04/2025 15:13;529,05
+47;Puma Flex;------;41;Feminino;20/04/2025 00:12;460,5
+48;Adidas Street;------;39;Feminino;22/04/2025 11:59;211,04
+49;Adidas Street;------;42;Feminino;21/04/2025 10:02;706,24
+50;Nike Ultra;------;35;Feminino;26/04/2025 09:02;454,09
